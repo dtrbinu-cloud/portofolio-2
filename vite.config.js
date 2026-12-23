@@ -6,4 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   base: '/',
   plugins: [react(), tailwindcss()],
+  preview: {
+    allowedHosts: ['portofolio-2-hu6b.onrender.com'],
+  },
 })
