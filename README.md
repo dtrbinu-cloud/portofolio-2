@@ -1,1 +1,1 @@
-https://binuportofolio.vercel.app
+link https://binuportofolio.vercel.app
